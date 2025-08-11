@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8DhQ/I5HXgyUZ4hWoABPhnKRapt5QSv20tLlziaK+9o=",
+  "Source": "NorthBliss.API",
+  "BasePath": "_content/NorthBliss.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

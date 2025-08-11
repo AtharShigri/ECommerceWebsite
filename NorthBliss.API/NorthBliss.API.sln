@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthBliss.API", "NorthBliss.API.csproj", "{19E49DC4-E5C9-4221-A895-77934B1A3FFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19E49DC4-E5C9-4221-A895-77934B1A3FFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19E49DC4-E5C9-4221-A895-77934B1A3FFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19E49DC4-E5C9-4221-A895-77934B1A3FFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19E49DC4-E5C9-4221-A895-77934B1A3FFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE166D45-D6D3-4E2D-98B2-FE905BD600D5}
+	EndGlobalSection
+EndGlobal
